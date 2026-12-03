@@ -86,7 +86,7 @@ ffprobe -version
 Reemplaza USUARIO por el nombre de tu cuenta de GitHub:
 
 ```powershell
-git clone https://github.com/USUARIO/PyStickerBot.git
+git clone https://github.com/C0deGabo/PyStickerBot.git
 cd PyStickerBot
 ```
 
@@ -155,7 +155,7 @@ pkg install -y clang make ndk-sysroot libjpeg-turbo
 ```bash
 cd ~
 
-git clone https://github.com/USUARIO/PyStickerBot.git
+git clone https://github.com/C0deGabo/PyStickerBot.git
 
 cd PyStickerBot
 ```
