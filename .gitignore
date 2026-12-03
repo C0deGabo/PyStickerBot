@@ -1,0 +1,34 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Node.js
+node_modules/
+
+# Sesiones y credenciales privadas de WhatsApp
+bridge/auth_info/
+bridge/auth_info_401_backup/
+bridge/creds_backup.json
+**/auth_info/
+**/auth_info_401_backup/
+**/creds_backup.json
+
+# Archivos temporales
+bridge/tmp/
+**/tmp/
+
+# Variables y configuraciones privadas
+.env
+.env.*
+
+# Logs
+*.log
+npm-debug.log*
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
